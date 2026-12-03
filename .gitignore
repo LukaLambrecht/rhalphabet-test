@@ -1,0 +1,6 @@
+# ignore outputs
+output_*
+
+# ignore compiled or cached python
+__pycache__
+**.pyc
